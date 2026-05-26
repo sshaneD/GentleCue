@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.fragments.HomeFragment">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:orientation="vertical">
+
+<!--            <TextView-->
+<!--                android:layout_width="wrap_content"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_marginTop="80dp"-->
+<!--                android:fontFamily="serif"-->
+<!--                android:text="Your Quote"-->
+<!--                android:textColor="@color/gentlePink"-->
+<!--                android:textSize="38dp" />-->
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="24dp"
+                android:layout_marginTop="80dp"
+                android:background="#F2F5F9"
+                app:cardBackgroundColor="@color/white"
+                app:cardElevation="4dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:gravity="center"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/quoteText"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="30dp"
+                        android:text="&quot;No matter how many mistakes you make or how slow you progress, you are still way ahead of everyone who isn't trying.&quot;"
+                        android:textAlignment="center"
+                        android:textColor="@color/gentlePink"
+                        android:textSize="18dp" />
+
+                    <TextView
+                        android:id="@+id/quoteAuthor"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginBottom="30dp"
+                        android:text="Tony Robbins"
+                        android:textAlignment="center"
+                        android:textAppearance="@style/Widget.AppCompat.Spinner.Underlined"
+                        android:textColor="@color/gentlePink"
+                        android:textSize="18dp"
+                        android:textStyle="italic" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="24dp"
+                android:layout_marginTop="30dp"
+                app:cardBackgroundColor="@color/white"
+                app:cardElevation="4dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginHorizontal="50dp"
+                        android:layout_marginVertical="20dp"
+                        android:backgroundTint="@color/gentlePink">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center"
+                            android:fontFamily="serif"
+                            android:text="How are you feeling today?"
+                            android:textColor="@color/white"
+                            android:textSize="12dp"
+                            android:textStyle="bold" />
+
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginHorizontal="10dp"
+                        android:layout_marginBottom="10dp"
+                        android:gravity="center_horizontal"
+                        android:orientation="horizontal">
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center"
+                            android:orientation="vertical">
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/calmButton"
+                                android:layout_width="60dp"
+                                android:layout_height="60dp"
+                                android:background="@android:color/transparent"
+                                app:icon="@drawable/ic_calm"
+                                app:iconGravity="textStart"
+                                app:iconPadding="0dp"
+                                app:iconSize="50dp"
+                                app:iconTint="@color/gentlePink" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:labelFor="@+id/calmButton"
+                                android:text="Calm"
+                                android:textAlignment="center"
+                                android:textColor="@color/gentlePink" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center"
+                            android:orientation="vertical">
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/happyButton"
+                                android:layout_width="60dp"
+                                android:layout_height="60dp"
+                                android:background="@android:color/transparent"
+                                app:icon="@drawable/ic_happy"
+                                app:iconGravity="textStart"
+                                app:iconPadding="0dp"
+                                app:iconSize="50dp"
+                                app:iconTint="@color/gentlePink" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:labelFor="@id/happyButton"
+                                android:text="Happy"
+                                android:textAlignment="center"
+                                android:textColor="@color/gentlePink" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center"
+                            android:orientation="vertical">
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/sadButton"
+                                android:layout_width="60dp"
+                                android:layout_height="60dp"
+                                android:background="@android:color/transparent"
+                                app:icon="@drawable/ic_sad"
+                                app:iconGravity="textStart"
+                                app:iconPadding="0dp"
+                                app:iconSize="50dp"
+                                app:iconTint="@color/gentlePink" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:labelFor="@id/sadButton"
+                                android:text="Sad"
+                                android:textAlignment="center"
+                                android:textColor="@color/gentlePink" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center"
+                            android:orientation="vertical">
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/stressedButton"
+                                android:layout_width="60dp"
+                                android:layout_height="60dp"
+                                android:background="@android:color/transparent"
+                                app:icon="@drawable/ic_stressed"
+                                app:iconGravity="textStart"
+                                app:iconPadding="0dp"
+                                app:iconSize="50dp"
+                                app:iconTint="@color/gentlePink" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:labelFor="@id/stressedButton"
+                                android:text="Stressed"
+                                android:textAlignment="center"
+                                android:textColor="@color/gentlePink" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center"
+                            android:orientation="vertical">
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/angryButton"
+                                android:layout_width="60dp"
+                                android:layout_height="60dp"
+                                android:background="@android:color/transparent"
+                                app:icon="@drawable/ic_angry"
+                                app:iconGravity="textStart"
+                                app:iconPadding="0dp"
+                                app:iconSize="50dp"
+                                app:iconTint="@color/gentlePink" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:labelFor="@id/angryButton"
+                                android:text="Angry"
+                                android:textAlignment="center"
+                                android:textColor="@color/gentlePink" />
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/saveButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="end"
+                        android:layout_marginRight="10dp"
+                        android:layout_marginBottom="10dp"
+                        android:text="Save"
+                        android:textSize="16dp"
+                        app:backgroundTint="@color/gentlePink"
+                        app:cornerRadius="14dp" />
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginHorizontal="24dp"
+                android:layout_marginTop="30dp"
+                android:layout_marginBottom="100dp"
+                app:cardBackgroundColor="@color/white"
+                app:cardElevation="4dp">
+
+                <LinearLayout
+                    android:id="@+id/calendarContainer"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal"
+                        android:gravity="center_vertical">
+
+                        <ImageButton
+                            android:id="@+id/btnPrevMonth"
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:src="@drawable/ic_arrow_left"
+                            android:background="?attr/selectableItemBackgroundBorderless"/>
+
+                        <TextView
+                            android:id="@+id/tvMonthYear"
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:gravity="center"
+                            android:text="March 2026"
+                            android:textSize="18sp"
+                            android:textStyle="bold"/>
+
+                        <ImageButton
+                            android:id="@+id/btnNextMonth"
+                            android:layout_width="40dp"
+                            android:layout_height="40dp"
+                            android:src="@drawable/ic_arrow_right"
+                            android:background="?attr/selectableItemBackgroundBorderless"/>
+                    </LinearLayout>
+
+                    <GridLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:columnCount="7"
+                        android:layout_marginTop="8dp">
+
+                        <TextView android:text="Sun" style="@style/CalendarDayHeader"/>
+                        <TextView android:text="Mon" style="@style/CalendarDayHeader"/>
+                        <TextView android:text="Tue" style="@style/CalendarDayHeader"/>
+                        <TextView android:text="Wed" style="@style/CalendarDayHeader"/>
+                        <TextView android:text="Thu" style="@style/CalendarDayHeader"/>
+                        <TextView android:text="Fri" style="@style/CalendarDayHeader"/>
+                        <TextView android:text="Sat" style="@style/CalendarDayHeader"/>
+                    </GridLayout>
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/calendarRecyclerView"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:nestedScrollingEnabled="false"/>
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+        </LinearLayout>
+    </ScrollView>
+</FrameLayout>

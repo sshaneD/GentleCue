@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gentlePink">#F77B9F</color>
+    <color name="gentlePinkBackground">#FFDFEA</color>
+    <color name="calm">#BDBDBD</color>
+    <color name="happy">#FFE082</color>
+    <color name="sad">#90CAF9</color>
+    <color name="stressed">#B39DDB</color>
+    <color name="angry">#EF5350</color>
+</resources>

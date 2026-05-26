@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.activities.JournalActivity">
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="50dp"
+        android:translationZ="3dp"
+        app:cardBackgroundColor="@color/gentlePinkBackground"
+        app:cardElevation="4dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/backButton"
+            style="@style/Widget.Material3.Button.IconButton"
+            android:layout_width="60dp"
+            android:layout_height="50dp"
+            app:icon="@drawable/ic_arrow_left"
+            app:iconGravity="textTop"
+            app:iconPadding="0dp"
+            app:iconSize="25dp"
+            app:iconTint="@color/black"
+            android:contentDescription="Back Button"
+            app:rippleColor="@android:color/transparent"
+            app:strokeColor="@android:color/transparent" />
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:layout_marginTop="50dp"
+        android:layout_marginEnd="24dp"
+        android:padding="12dp"
+        android:translationZ="3dp"
+        app:cardBackgroundColor="@color/gentlePinkBackground"
+        app:cardElevation="4dp">
+
+        <com.google.android.material.button.MaterialButtonGroup
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/deleteButton"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="70dp"
+                android:layout_height="50dp"
+                app:icon="@android:drawable/ic_menu_delete"
+                app:iconGravity="textTop"
+                app:iconPadding="0dp"
+                app:iconSize="25dp"
+                app:iconTint="@color/black"
+                android:contentDescription="Delete Button"
+                app:rippleColor="@android:color/transparent"
+                app:strokeColor="@android:color/transparent" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/saveNoteButton"
+                style="@style/Widget.Material3.Button.IconButton"
+                android:layout_width="70dp"
+                android:layout_height="50dp"
+                app:icon="@android:drawable/ic_menu_save"
+                app:iconGravity="textTop"
+                app:iconPadding="0dp"
+                app:iconSize="25dp"
+                app:iconTint="@color/black"
+                android:contentDescription="Save Button"
+                app:rippleColor="@android:color/transparent"
+                app:strokeColor="@android:color/transparent" />
+
+        </com.google.android.material.button.MaterialButtonGroup>
+
+    </com.google.android.material.card.MaterialCardView>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/gentlePink">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="110dp"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/dateEdited"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:text="March 28, 2026 at 11:17 PM"
+                android:textColor="@color/white" />
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:boxStrokeColor="@android:color/transparent"
+                app:boxStrokeWidth="0dp">
+
+                <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/noteInput"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginHorizontal="16dp"
+                    android:gravity="top|start"
+                    android:inputType="textMultiLine"
+                    android:minHeight="650dp"
+                    android:overScrollMode="always"
+                    android:textColor="@color/white" />
+
+            </com.google.android.material.textfield.TextInputLayout>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

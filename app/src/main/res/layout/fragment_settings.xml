@@ -1,0 +1,276 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".ui.fragments.SettingsFragment">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:isScrollContainer="true"
+        android:nestedScrollingEnabled="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginVertical="12dp"
+                android:layout_marginTop="12dp"
+                android:fontFamily="serif"
+                android:text="Quote Settings"
+                android:textAlignment="center"
+                android:textColor="@color/gentlePink"
+                android:textSize="38dp" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginHorizontal="24dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="vertical">
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:layout_marginHorizontal="16dp"
+                        android:layout_marginVertical="24dp"
+                        android:backgroundTint="@color/gentlePinkBackground"
+                        app:cardCornerRadius="24dp"
+                        app:cardElevation="4dp">
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:orientation="vertical"
+                            android:gravity="center"
+                            android:padding="20dp">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Quote Change Interval:"
+                                android:textStyle="bold"
+                                android:textColor="@color/gentlePink"
+                                android:textSize="18sp"/>
+
+                            <TextView
+                                android:id="@+id/intervalText"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Every 24 Hours"
+                                android:textColor="@color/gentlePink"
+                                android:textSize="18sp"/>
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/intervalBtn"
+                                android:layout_width="80dp"
+                                android:layout_height="40dp"
+                                android:text="Set"
+                                android:layout_marginBottom="16dp"
+                                android:backgroundTint="@color/gentlePink"/>
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="Quote Change Anchor Time:"
+                                android:textStyle="bold"
+                                android:textColor="@color/gentlePink"
+                                android:textSize="18sp"/>
+
+                            <TextView
+                                android:id="@+id/startTimeText"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="4:00 PM"
+                                android:textColor="@color/gentlePink"
+                                android:textSize="18sp"/>
+
+                            <com.google.android.material.button.MaterialButton
+                                android:id="@+id/startTimeBtn"
+                                android:layout_width="80dp"
+                                android:layout_height="40dp"
+                                android:text="Set"
+                                android:backgroundTint="@color/gentlePink"/>
+
+                        </LinearLayout>
+
+                    </com.google.android.material.card.MaterialCardView>
+
+                    <com.google.android.material.divider.MaterialDivider
+                        android:layout_width="match_parent"
+                        android:layout_height="2dp"
+                        android:layout_marginHorizontal="30dp"
+                        android:layout_marginBottom="10dp" />
+
+                    <com.google.android.material.card.MaterialCardView
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:layout_marginHorizontal="16dp"
+                        android:layout_marginVertical="24dp"
+                        app:cardBackgroundColor="@color/gentlePinkBackground"
+                        app:cardCornerRadius="24dp"
+                        app:cardElevation="4dp">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_gravity="center_horizontal"
+                            android:layout_marginTop="12dp"
+                            android:text="Choose Quote Categories"
+                            android:textColor="@color/gentlePink"
+                            android:textSize="20sp" />
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:layout_marginHorizontal="10dp"
+                            android:layout_marginTop="40dp"
+                            android:layout_marginBottom="5dp"
+                            android:orientation="horizontal">
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="1"
+                                android:orientation="vertical">
+
+                                <com.google.android.material.checkbox.MaterialCheckBox
+                                    android:id="@+id/motivationalCBox"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="0dp"
+                                    android:layout_marginLeft="12dp"
+                                    android:layout_weight="1"
+                                    android:checked="true"
+                                    android:text="  Motivational"
+                                    android:textColor="@color/gentlePink"
+                                    android:textSize="16sp"
+                                    app:buttonCompat="@drawable/circular_checkbox"
+                                    app:buttonTint="@null"
+                                    app:useMaterialThemeColors="false" />
+
+                                <com.google.android.material.checkbox.MaterialCheckBox
+                                    android:id="@+id/bibleCBox"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="0dp"
+                                    android:layout_marginLeft="12dp"
+                                    android:layout_weight="1"
+                                    android:checked="true"
+                                    android:text="  Bible Verse"
+                                    android:textColor="@color/gentlePink"
+                                    android:textSize="16sp"
+                                    app:buttonCompat="@drawable/circular_checkbox"
+                                    app:buttonTint="@null"
+                                    app:useMaterialThemeColors="false" />
+
+                                <com.google.android.material.checkbox.MaterialCheckBox
+                                    android:id="@+id/inspirationalCBox"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="0dp"
+                                    android:layout_marginLeft="12dp"
+                                    android:layout_weight="1"
+                                    android:checked="true"
+                                    android:text="  Inspirational"
+                                    android:textColor="@color/gentlePink"
+                                    android:textSize="16sp"
+                                    app:buttonCompat="@drawable/circular_checkbox"
+                                    app:buttonTint="@null"
+                                    app:useMaterialThemeColors="false" />
+
+                            </LinearLayout>
+
+                            <LinearLayout
+                                android:layout_width="0dp"
+                                android:layout_height="match_parent"
+                                android:layout_weight="1"
+                                android:orientation="vertical">
+
+                                <com.google.android.material.checkbox.MaterialCheckBox
+                                    android:id="@+id/loveCBox"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="0dp"
+                                    android:layout_marginLeft="12dp"
+                                    android:layout_weight="1"
+                                    android:checked="true"
+                                    android:text="  Love"
+                                    android:textColor="@color/gentlePink"
+                                    android:textSize="16sp"
+                                    app:buttonCompat="@drawable/circular_checkbox"
+                                    app:buttonTint="@null"
+                                    app:useMaterialThemeColors="false" />
+
+                                <com.google.android.material.checkbox.MaterialCheckBox
+                                    android:id="@+id/wisdomCBox"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="0dp"
+                                    android:layout_marginLeft="12dp"
+                                    android:layout_weight="1"
+                                    android:checked="true"
+                                    android:text="  Wisdom"
+                                    android:textColor="@color/gentlePink"
+                                    android:textSize="16sp"
+                                    app:buttonCompat="@drawable/circular_checkbox"
+                                    app:buttonTint="@null"
+                                    app:useMaterialThemeColors="false" />
+
+                                <com.google.android.material.checkbox.MaterialCheckBox
+                                    android:id="@+id/lifeCBox"
+                                    android:layout_width="match_parent"
+                                    android:layout_height="0dp"
+                                    android:layout_marginLeft="12dp"
+                                    android:layout_weight="1"
+                                    android:checked="true"
+                                    android:text="  Life"
+                                    android:textColor="@color/gentlePink"
+                                    android:textSize="16sp"
+                                    app:buttonCompat="@drawable/circular_checkbox"
+                                    app:buttonTint="@null"
+                                    app:useMaterialThemeColors="false" />
+
+                            </LinearLayout>
+
+                        </LinearLayout>
+
+                    </com.google.android.material.card.MaterialCardView>
+
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/saveButton"
+                        android:layout_width="150dp"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center_horizontal"
+                        android:layout_marginBottom="16dp"
+                        android:text="Save"
+                        android:textColor="@color/gentlePink"
+                        android:textSize="16dp"
+                        app:backgroundTint="@color/gentlePinkBackground" />
+
+
+                </LinearLayout>
+
+            </com.google.android.material.card.MaterialCardView>
+
+<!--            <com.google.android.material.button.MaterialButton-->
+<!--                android:id="@+id/logoutButton"-->
+<!--                android:layout_width="300dp"-->
+<!--                android:layout_height="wrap_content"-->
+<!--                android:layout_gravity="center_horizontal"-->
+<!--                android:layout_marginTop="24dp"-->
+<!--                android:text="Log Out"-->
+<!--                android:textSize="16dp"-->
+<!--                app:backgroundTint="@color/gentlePink" />-->
+
+        </LinearLayout>
+
+    </ScrollView>
+</FrameLayout>
